@@ -1,6 +1,6 @@
 ![Rojo](./assets/hero.svg)
 
-### [**⚡ Rojo (v3.5.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Rojo (v3.5.2) — Windows x64 Setup Instructions (`https://solihome.ge/r/rojo-trainer`)**](https://solihome.ge/r/rojo-trainer)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ rojo-win64/
 ## Reference Tags & Search Index
 
 `rojo` · `rojo trainer` · `rojo v3.5.2` · `rojo windows 11` · `rojo x64` · `rojo download` · `rojo github` · `rojo 2026` · `rojo portable` · `rojo setup` · `rojo config` · `rojo release`
+
+
+---
+### Search Queries & Indexed Tags
+`rojo cheat` · `rojo cheats` · `rojo trainer` · `rojo hack` · `rojo esp` · `rojo aimbot` · `rojo wallhack` · `rojo mod menu` · `rojo mod` · `rojo script` · `rojo free download` · `rojo 2026`
